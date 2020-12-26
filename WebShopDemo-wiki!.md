@@ -16,7 +16,7 @@ Next iteration
 > -  Images
 > - Price
 > - Currency Conversion (web-service) (some kind of global cache)
-> - Orders
+- Orders
 > - Payment yes/no
 
 ***
